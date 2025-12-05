@@ -1,0 +1,36 @@
+{
+  "name": "twitch-memecoin-bot",
+  "version": "1.0.0",
+  "description": "Bot Twitch autonome pour afficher prix et infos de memecoins",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "bot": "node src/bot.js"
+  },
+  "keywords": [
+    "twitch",
+    "bot",
+    "memecoin",
+    "crypto",
+    "dex"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "better-sqlite3": "^11.7.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "tmi.js": "^1.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
